@@ -1,0 +1,2 @@
+# youtube-ai
+An AI-powered tool to optimize YouTube video titles, generate SEO keywords, hashtags, and create eye-catching thumbnails using Google Gemini.
